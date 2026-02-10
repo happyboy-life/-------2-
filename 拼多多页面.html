@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>导航栏</title>
+</head>
+<style>
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.navbar{
+    background-color: #fff;
+    border-bottom: 1px solid #e6e6e6;
+    padding: 12px 20px;
+}
+.list li a{
+    text-decoration: none;
+    color: #333;
+    font-size: small;
+}
+.list{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.list li a:hover{
+    color: red;
+}
+</style>
+<title>活动区</title>
+<style>
+            .activity-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        .activity-title {
+            font-size: 16px;
+            color: #333;
+        }
+        .more-link {
+            text-decoration: none;
+            color: #666;
+            font-size: 14px;
+        }
+</style>
+<title>横幅区</title>
+<style>
+            .banner {
+            margin: 20px;
+            height: 250px;
+            background-color: #f9d7d7;
+            border-radius: 4px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .banner-title {
+            font-size: 24px;
+            color: #993333;
+            margin-bottom: 20px;
+        }
+        .banner-items {
+            display: flex;
+            gap: 30px;
+            align-items: flex-end;
+        }
+        .banner-item {
+            width: 120px;
+            height: 150px;
+            background-color: #fff;
+            border-radius: 4px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 12px;
+            color: #666;
+        }
+        .banner::before, .banner::after {
+            content: '';
+            position: absolute;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background-color: rgba(255,255,255,0.3);
+        }
+        .banner::before {
+            top: 50px;
+            left: 300px;
+        }
+        .banner::after {
+            bottom: 50px;
+            right: 300px;
+        }
+        .activity-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 0 20px 20px;
+        }
+        .card-title {
+            font-size: 20px;
+            color: #996633;
+            margin-bottom: 20px;
+        }
+        .card-3 .card-title {
+            color: #999;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+        .card-3 .card-subtitle {
+            color: #999;
+            font-size: 14px;
+        }
+</style>
+<body>
+    <nav class="navbar">
+        <ul class="list">
+            <li><a href="https://www.pinduoduo.com/">首页</a></li>
+            <li><a href="https://ims.pinduoduo.com/">拼多多商家入驻</a></li>
+            <li><a href="https://www.pinduoduo.com/home/news/">热点资讯</a></li>
+            <li><a href="https://careers.pddglobalhr.com/jobs">社会招聘</a></li>
+            <li><a href="https://careers.pddglobalhr.com/campus">校园招聘</a></li>
+            <li><a href="https://supplier.pinduoduo.com/">招采平台</a></li>
+            <li><a href="https://www.pinduoduo.com/home/help/">帮助中心</a></li>
+            <li><a href="https://jubao.pinduoduo.com/home">举报平台</a></li>
+            <li><a href="https://jinbao.pinduoduo.com/">分享赚钱</a></li>
+            <li><a href="https://mcmd.pinduoduo.com/queryExpress">查快递</a></li>
+        </ul>
+    </nav>
+    <div class="activity-header">
+        <div class="activity-title">精彩活动</div>
+        <a href="#" class="more-link">更多&gt;</a>
+    </div>
+    <div class="banner">
+        <div class="banner-title">限时秒杀</div>
+        <div class="banner-items">
+            <div class="banner-item">手表</div>
+            <div class="banner-item">羽绒服</div>
+            <div class="banner-item">抽纸</div>
+        </div>
+        </div>
+    </div>
+    <div class="activity-cards">
+        <div class="card card-3">
+            <div class="card-title">下载APP</div>
+            <div class="card-subtitle">更多精彩</div>
+        </div>
+    </div>
+</body>
+</html>
